@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+*.pdb
+*.log
+*.dll
+*.exe
+*.zip
+.env*
+BepInEx/
+Carpenter_Data/
